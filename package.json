@@ -1,11 +1,14 @@
 {
+  "scripts": {
+    "start": "nodemon server.js",
+    "test": "vitest run"
+  },
   "dependencies": {
     "express": "^5.1.0"
   },
-  "scripts": {
-    "start": "nodemon server.js"
-  },
   "devDependencies": {
+    "jsdom": "^26.1.0",
+    "vitest": "^2.1.9",
     "nodemon": "^3.1.10"
   }
 }
